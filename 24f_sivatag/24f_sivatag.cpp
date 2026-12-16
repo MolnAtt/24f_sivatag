@@ -174,6 +174,7 @@ void utvonal_rajzolasa(const vector<string>& m, const vector<vector<int>>& utvon
             {
                 Ki(m[i][j], Color::White);
             }
+            cout << " ";
         }
         cout << endl;
     }
